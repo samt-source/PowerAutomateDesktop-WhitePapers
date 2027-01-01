@@ -6,7 +6,7 @@ A systems engineering framework for environment-aware automation in Power Automa
 
 **Author:** Sam Timothy ([ORCID 0009-0007-2851-9401](https://orcid.org/0009-0007-2851-9401))  
 **Version:** 1.1 (January 2027). First published October 29, 2025 as v1.0.0.  
-**DOI (all versions):** [10.5281/zenodo.17470280](https://doi.org/10.5281/zenodo.17470280) · **v1.0.0:** [10.5281/zenodo.17470281](https://doi.org/10.5281/zenodo.17470281)
+**DOI (all versions):** [10.5281/zenodo.17470280](https://doi.org/10.5281/zenodo.17470280) · **v1.1:** [10.5281/zenodo.25859594](https://doi.org/10.5281/zenodo.25859594) · **v1.0.0:** [10.5281/zenodo.17470281](https://doi.org/10.5281/zenodo.17470281)
 
 ---
 
@@ -161,7 +161,7 @@ The configuration-based approach works around a limitation in Power Automate Des
 
 ## Change Log
 
-- **1.1 (January 2027):** Reworded to describe configuration-based environment resolution accurately. Added an explicit Production account list, fail-safe stop for unknown accounts, configurable config path, example output and a Limitations section. Script renamed to `Resolve-PadEnvironment.ps1`.
+- **1.1 (January 1, 2027, [DOI 10.5281/zenodo.25859594](https://doi.org/10.5281/zenodo.25859594)):** Reworded to describe configuration-based environment resolution accurately. Added an explicit Production account list, fail-safe stop for unknown accounts, configurable config path, example output and a Limitations section. Script renamed to `Resolve-PadEnvironment.ps1`.
 - **1.0.0 (October 29, 2025):** First published version ([DOI 10.5281/zenodo.17470281](https://doi.org/10.5281/zenodo.17470281)).
 
 ## How to Cite
