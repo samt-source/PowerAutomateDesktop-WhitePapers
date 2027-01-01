@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Systems Approach to Environment-Aware Automation in Power Automate Desktop"
+type: software
+authors:
+  - family-names: Timothy
+    given-names: "Sam Daniel J"
+    orcid: "https://orcid.org/0009-0007-2851-9401"
+    affiliation: "Sysfleet Consulting LLC"
+version: "1.1"
+date-released: "2027-01-01"
+doi: 10.5281/zenodo.17470280
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.17470281
+    description: "Version 1.0.0"
+license: MIT
+repository-code: "https://github.com/samt-source/PowerAutomateDesktop-WhitePapers"
+keywords:
+  - Power Automate Desktop
+  - RPA
+  - environment detection
+  - configuration management
+  - Power Platform
